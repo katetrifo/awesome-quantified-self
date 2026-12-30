@@ -144,6 +144,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Instant Heart Rate](http://www.azumio.com/s/instantheartrate/index.html) - Fast and accurate mobile heart rate monitor (iOS, Android, Windows).
 - [HRV4Training](https://www.hrv4training.com/) - Track Heart Rate Variability, Stress, and other contextual data points using your smartphone camera and receive personalized advice to optimize your health and training (iOS, Android).
 - [Welltory](https://www.welltory.com/) - The go-to health app that lets users track their heart rate variability, stress, and energy levels, along with aggregated health and fitness analytics from different wearable devices and apps.
+- [inner tape](https://innertape.app/) - Records heart rate, RR intervals and HRV from Bluetooth chest straps continuously in the background on iPhone, plus ECG from the Polar H10, and exports raw CSV.
 
 ### Media Consumption
 - [Goodreads](https://www.goodreads.com/) - Lets users track and rate books and network with other readers (Web, iOS, Android). 
